@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:21:41.869615+00:00",
+ "updated": "2026-12-06T01:53:20.543219+00:00",
  "pages": {
   "hamrah-seller": {
    "status": "ok",
@@ -48,31 +48,31 @@
       {
        "type": "reactions",
        "name": "Reactions",
-       "value": 0,
+       "value": 6,
        "unit": "count"
       },
       {
        "type": "comments",
        "name": "Comments",
-       "value": 0,
+       "value": 2,
        "unit": "count"
       },
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 0,
+       "value": 3.05,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Video Views",
-       "value": 0,
+       "value": 394,
        "unit": "count"
       },
       {
        "type": "shares",
        "name": "Shares",
-       "value": 0,
+       "value": 4,
        "unit": "count"
       },
       {
@@ -84,17 +84,17 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 0,
+       "value": 102.37,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 0,
+       "value": 9.97,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T17:11:15.788Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b1445a72a341611cd7a45ca",
@@ -182,13 +182,13 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 9.13,
+       "value": 9.02,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Video Views",
-       "value": 252,
+       "value": 255,
        "unit": "count"
       },
       {
@@ -206,17 +206,17 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 49.1,
+       "value": 49.3,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 7.19,
+       "value": 7.13,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.709Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b102be10601ddd966011588",
@@ -334,11 +334,11 @@
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 8.4,
+       "value": 8.36,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.695Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b0d83217ab83fa5681dbb11",
@@ -460,7 +460,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.736Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b0c219dc0909a51061b0bff",
@@ -572,17 +572,17 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 29.28,
+       "value": 11.28,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 8.02,
+       "value": 2.8,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.766Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b09b2eebb117e5ba762290a",
@@ -694,17 +694,17 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 16.23,
+       "value": 6.32,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 5.51,
+       "value": 2.13,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.720Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b084ff2c2ecfb8532445404",
@@ -816,17 +816,17 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 92.8,
+       "value": 33.98,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 9.5,
+       "value": 3.44,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.770Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b07dea963939e1d007fbd47",
@@ -944,11 +944,11 @@
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 4.25,
+       "value": 4.23,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.690Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b06aab16212ba833cae5d4c",
@@ -1036,13 +1036,13 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 5.29,
+       "value": 5.24,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Video Views",
-       "value": 1286,
+       "value": 1298,
        "unit": "count"
       },
       {
@@ -1070,7 +1070,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.717Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b0407004d584ce26838be90",
@@ -1320,7 +1320,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.749Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b019759846b0ee9070bf0bf",
@@ -1378,7 +1378,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.723Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b01971f8bd84d5966ec778b",
@@ -1591,7 +1591,7 @@
       {
        "type": "reactions",
        "name": "Reactions",
-       "value": 177,
+       "value": 178,
        "unit": "count"
       },
       {
@@ -1603,13 +1603,13 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 11.59,
+       "value": 11.63,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Video Views",
-       "value": 1596,
+       "value": 1599,
        "unit": "count"
       },
       {
@@ -1621,23 +1621,23 @@
       {
        "type": "reach",
        "name": "Reach",
-       "value": 1588,
+       "value": 1590,
        "unit": "count"
       },
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 320.5,
+       "value": 320.83,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 5.55,
+       "value": 5.54,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.698Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b016d815f0f4c57e4a2accc",
@@ -1695,7 +1695,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.757Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6b00a22c13ff33cd9476af04",
@@ -1753,7 +1753,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T05:04:03.745Z"
+     "metricsUpdatedAt": "2026-12-05T23:01:27.163Z"
     },
     {
      "id": "6afef10655edf8314fb848df",
@@ -2167,7 +2167,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T06:19:05.150Z"
+     "metricsUpdatedAt": "2026-12-06T00:36:20.882Z"
     },
     {
      "id": "6aff3b0f616aa34a92058407",
@@ -2289,7 +2289,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-05T06:19:05.152Z"
+     "metricsUpdatedAt": "2026-12-06T00:36:20.882Z"
     },
     {
      "id": "6afb4623b4a7756f8d81f2ab",
