@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T06:45:34Z",
+ "updated_at": "2026-12-06T08:01:59Z",
  "timezone": "Asia/Tehran",
  "pages": {
   "hamrah-seller": {
@@ -24,7 +24,7 @@
      "notes": [],
      "error": "RuntimeError: public profile endpoint blocked (HTTP 429, text/plain); profile page HTTP 302",
      "fetched_at": null,
-     "last_attempt_at": "2026-12-06T06:45:42Z",
+     "last_attempt_at": "2026-12-06T08:02:07Z",
      "last_post_at": null,
      "last_change_at": null
     },
@@ -44,7 +44,7 @@
      "recent": [],
      "notes": [],
      "error": null,
-     "fetched_at": "2026-12-06T06:45:50Z",
+     "fetched_at": "2026-12-06T08:02:15Z",
      "channel_id": "UC8qU5BbC-KmKVXgsKklGikw",
      "title": "Hamrah Seller",
      "oauth": {
@@ -74,7 +74,7 @@
       "Aparat public API gives views; likes/comments are not exposed"
      ],
      "error": null,
-     "fetched_at": "2026-12-06T06:45:59Z",
+     "fetched_at": "2026-12-06T08:02:23Z",
      "title": "Hamrah Seller",
      "avatar_src": "https://www.aparat.com/public/public/aparat/img/global/avatar-is-channel.png",
      "avatar_hash": null,
@@ -99,9 +99,9 @@
       "TikTok profile page exposes totals only; per-video stats and dates are not available"
      ],
      "error": null,
-     "fetched_at": "2026-12-06T06:46:01Z",
+     "fetched_at": "2026-12-06T08:02:28Z",
      "title": "Hamrah Seller",
-     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/32eee754abab99a61c461357d77ab5b8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fbbe0afe&x-expires=1796709600&x-signature=xI5coWqSAOLh9Yz5LkRbdTW5AVc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/32eee754abab99a61c461357d77ab5b8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=41bb96ca&x-expires=1796716800&x-signature=szhxVaBjaAZ6gi0wULkNzl0NQLI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
      "avatar_hash": null,
      "last_post_at": null,
      "last_change_at": null
@@ -118,7 +118,7 @@
      "handle": "titanstation",
      "url": "https://www.instagram.com/titanstation/",
      "ok": true,
-     "stale": true,
+     "stale": false,
      "source": "Instagram public profile embed",
      "followers": 41,
      "followers_approx": false,
@@ -139,7 +139,7 @@
        "views": null,
        "likes": 18,
        "comments": 0,
-       "thumb": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/937511295_1589245819627153_2987235478653648747_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTU4MDQxNDI5ODYwMDkyNTE2NDY2ODEwMzMxOTY2Mzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBU3Z0WFo0M29XIn0%3D&_nc_ohc=AOzY5ztvy_oQ7kNvwFI8hGQ&_nc_oc=AdoXVclXjzSR01u0QcvzBNaTOn_RacYLbI8FN0l9hmdTz9DvBLwJ3hbmifdtnsAgoR4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=6zednpGqIdD_132Ncxu14g&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&oh=00_AQUKdiGsCWdZN9NuuYGcPbxHQuNO9-siwY5U2YgDLNYpOw&oe=6B1AD0F2"
+       "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/937511295_1589245819627153_2987235478653648747_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTU4MDQxNDI5ODYwMDkyNTE2NDY2ODEwMzMxOTY2Mzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBU3Z0WFo0M29XIn0%3D&_nc_ohc=AOzY5ztvy_oQ7kNvwH61a2t&_nc_oc=Ado3hkpOOLlILO1gBbyi5OlFgvLiAS4Zz2Lbcqp5x5hpOMUUiI83GkjjFiVSIDYXPXk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=yoTnB3eAhA2NhMFnI2RLww&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&oh=00_AQWfjdrgfOBO4bJtuoAUlvv2IYRrkHhbO25_rC3YlwMV1Q&oe=6B1AD0F2"
       },
       {
        "shares": null,
@@ -153,7 +153,7 @@
        "views": null,
        "likes": 64,
        "comments": 0,
-       "thumb": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/939200869_1148244671268431_4478595755533399481_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzMyNTE3MTI4ODA5ODYyNzE0Nzc3MjQyOTQ1Njk4MTM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBU3Z0WFo0M29XIn0%3D&_nc_ohc=jUhj70q7uMcQ7kNvwEK_QRQ&_nc_oc=Adq4KIFLtSDpkgow4hqmgKfObK64kfXPU_1wdJsRuMIEShXkKpGdilh6uHYjH8VhUw8&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=6zednpGqIdD_132Ncxu14g&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&oh=00_AQX9mfwdmIqWj_2PBJiK1gFm7djh17gHTzEyzDV0U9zU3w&oe=6B1AADF7"
+       "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/939200869_1148244671268431_4478595755533399481_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MzMyNTE3MTI4ODA5ODYyNzE0Nzc3MjQyOTQ1Njk4MTM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBU3Z0WFo0M29XIn0%3D&_nc_ohc=jUhj70q7uMcQ7kNvwE-SUJR&_nc_oc=AdrWkaBCEAtqfR_epS6fnJUZt73_wmLhBUhsMYBDKg0ifYJHifxcg51QoXb2t9Ve0u8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=yoTnB3eAhA2NhMFnI2RLww&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&oh=00_AQW4wR7UksiiT5L-EbJLZRyG1yqyzE8mOFK6lX4kGEeTmQ&oe=6B1AE637"
       },
       {
        "shares": null,
@@ -167,7 +167,7 @@
        "views": null,
        "likes": 60,
        "comments": 0,
-       "thumb": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/937907223_18132148939825834_2281944103575363880_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg2MzY3MjU5MDM2MTUzMjE4MTMyMTQ4OTMzODI1ODM0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFTdnRYWjQzb1cifQ%3D%3D&_nc_ohc=DppNxnNKa_oQ7kNvwGReX9Y&_nc_oc=AdqKEt8Mde6KHbfsWJZZZmoz5tcwqzgdDbgeDadAnUDEytLqpsm9MrkRgitOPzKnwOY&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=6zednpGqIdD_132Ncxu14g&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQWH0iuHoW2odozSbTsZQiRKVEvjXXmesuL2zwF1uefv4g&oe=6B1AD762"
+       "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/937907223_18132148939825834_2281944103575363880_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg2MzY3MjU5MDM2MTUzMjE4MTMyMTQ4OTMzODI1ODM0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFTdnRYWjQzb1cifQ%3D%3D&_nc_ohc=DppNxnNKa_oQ7kNvwGjJEsY&_nc_oc=Adrh0UgmToj28hVeM6gcOgs3laePRoRpYxg_cTKzPt3B035XkLYh_blITEFb4psoOU0&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=yoTnB3eAhA2NhMFnI2RLww&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQWSJc4u6IMtZx4iidEk5hGfpF48SeKPB6WjWnbQUJTHaQ&oe=6B1AD762"
       },
       {
        "shares": null,
@@ -181,7 +181,7 @@
        "views": null,
        "likes": 36,
        "comments": 0,
-       "thumb": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/933561945_18131953411825834_3546477321056933858_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTEwNDQ1NTQ4MjgxNDY4OTE4MTMxOTUzNDA4ODI1ODM0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFTdnRYWjQzb1cifQ%3D%3D&_nc_ohc=N70V-eNtAqYQ7kNvwHoM_E7&_nc_oc=AdoqkHzd1oy2yG7I4tRHC-eKYx9KZnABdbQ2tRaWRj-kIq-yci3ri0JqJ1uIMPR2m2A&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=6zednpGqIdD_132Ncxu14g&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQVqDDYcDe1jyZtDGCbdSn_Qmn7_d2tYMuNuB7iKkdkb9w&oe=6B1AB25D"
+       "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/933561945_18131953411825834_3546477321056933858_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTEwNDQ1NTQ4MjgxNDY4OTE4MTMxOTUzNDA4ODI1ODM0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFTdnRYWjQzb1cifQ%3D%3D&_nc_ohc=N70V-eNtAqYQ7kNvwGXFg1_&_nc_oc=AdovFnwC4KXxTTTHXIuTW6A3tVkSiPPHxO40rp31cS1HDn0rnyb9RxqhHhxfKOVY4Ns&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=yoTnB3eAhA2NhMFnI2RLww&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQXy3NCXxEHx8Ag2VkIyrnTYQ02-zUax9Op-X7Nn0blukQ&oe=6B1AEA9D"
       },
       {
        "shares": null,
@@ -195,7 +195,7 @@
        "views": null,
        "likes": 22,
        "comments": 0,
-       "thumb": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/932688466_18131567458825834_6636320744823613069_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTc2NzE4MjEzOTkyMTIxMDE4MTMxNTY3NDU1ODI1ODM0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFTdnRYWjQzb1cifQ%3D%3D&_nc_ohc=hBM968vy_I4Q7kNvwGONe42&_nc_oc=Adow_ewrs0xyLihtqRnQaqTpeRi6auCI3FVA8LQPfTdH1WupJE26PZ7viYcGQO46-ko&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=6zednpGqIdD_132Ncxu14g&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQVl9UWQpDJVcY3a6TFQCXwzTrn4mTyGfI17ju17u9CYaw&oe=6B1ADEAC"
+       "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/932688466_18131567458825834_6636320744823613069_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTc2NzE4MjEzOTkyMTIxMDE4MTMxNTY3NDU1ODI1ODM0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFTdnRYWjQzb1cifQ%3D%3D&_nc_ohc=hBM968vy_I4Q7kNvwEnasfb&_nc_oc=AdrCEzyMO76D5MvpByQUMDJ0VVWaU4W9yNIxlJhdFAuaWuTcIGHLL41MitRBi2pdxSA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=yoTnB3eAhA2NhMFnI2RLww&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQU_Noz2YZh2resrNbDzBmdQOzRvT86rX_2_1yLaDrCjXw&oe=6B1ADEAC"
       },
       {
        "shares": null,
@@ -209,20 +209,19 @@
        "views": null,
        "likes": 96,
        "comments": 0,
-       "thumb": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/930521060_18131356645825834_7059059823264526308_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTAwNDQ0ODA3OTgwMjAwMjE4MTMxMzU2NjQyODI1ODM0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFTdnRYWjQzb1cifQ%3D%3D&_nc_ohc=LzBujUev31oQ7kNvwGpJM5U&_nc_oc=Adpq4zRWYHAWcIoAs9fl0w0Zh2jajNQnghD-SHEsDbzsYpQikJfZun208RQ2f_8E40s&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=6zednpGqIdD_132Ncxu14g&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQXZqbG6M6cuShsDLh_SQcC-4VGtRz13LAu7MNCIat50oA&oe=6B1ACD56"
+       "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/930521060_18131356645825834_7059059823264526308_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTAwNDQ0ODA3OTgwMjAwMjE4MTMxMzU2NjQyODI1ODM0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFTdnRYWjQzb1cifQ%3D%3D&_nc_ohc=LzBujUev31oQ7kNvwGE4mZ2&_nc_oc=AdqXPD4ql4d48X92spFy76373l1Ncufkkz4L4QTgzGEVRmicstvThLdSJKC9jRMpCTQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=yoTnB3eAhA2NhMFnI2RLww&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQWn7RSGI8jVD3XHOTH0_-7hSSeNgrE9hB0w37UZs6F-ig&oe=6B1ACD56"
       }
      ],
      "notes": [
       "public embed page: views/shares/saves need the Graph API token"
      ],
-     "error": "RuntimeError: public profile endpoint blocked (HTTP 429, text/plain); profile page HTTP 302",
-     "fetched_at": "2026-12-06T05:44:48Z",
+     "error": null,
+     "fetched_at": "2026-12-06T08:02:34Z",
      "title": "TitanStation",
-     "avatar_src": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/899689915_18128011468825834_4868610862395548308_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GLstoDXqZBWUVGdAAJTiscrIx5BDbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDAuQzMifQ%3D%3D&_nc_ohc=BiEdTjbaf9EQ7kNvwHO10do&_nc_oc=Adoma8fUC8kLaJvc-TkLyWYIpHKCO21loO7RJeLPfXLTnYssTWwM95jpPDll69lVVdc&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=6zednpGqIdD_132Ncxu14g&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUPEAgme6mzsKM35_3DDUZ1HedBQIUWLSeT_HpnXxD6Rw&oe=6B1ABE02",
+     "avatar_src": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/899689915_18128011468825834_4868610862395548308_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GLstoDXqZBWUVGdAAJTiscrIx5BDbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDAuQzMifQ%3D%3D&_nc_ohc=BiEdTjbaf9EQ7kNvwF9ysgk&_nc_oc=Adph4eYBuVgQ_Vwm8ISl80LcCeK7jX35pIBKiqlk5VUt9-1C8L5y5oXoLpg_NFIdA7U&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=yoTnB3eAhA2NhMFnI2RLww&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVrEe0aWRH2OSku3ChEvUfmSgXGlXrS7HEk95QkToKv9w&oe=6B1AF642",
      "avatar_hash": "395d9571",
      "last_post_at": "2026-12-05T17:13:33Z",
-     "last_change_at": "2026-12-05T17:27:53Z",
-     "last_attempt_at": "2026-12-06T06:46:12Z"
+     "last_change_at": "2026-12-05T17:27:53Z"
     },
     "youtube": {
      "platform": "youtube",
@@ -247,8 +246,8 @@
        "title": "چند تا شهاب می‌بینی؟",
        "url": "https://www.youtube.com/watch?v=WL-vJOQ2Y20",
        "published": "2026-12-05T17:13:54Z",
-       "views": 457,
-       "likes": 8,
+       "views": 481,
+       "likes": 11,
        "comments": 2,
        "thumb": "https://i.ytimg.com/vi/WL-vJOQ2Y20/mqdefault.jpg"
       },
@@ -261,7 +260,7 @@
        "title": "برای اتفاقی که نیفتاده عذاب می‌کشی؟",
        "url": "https://www.youtube.com/watch?v=rRsWcwjEjnA",
        "published": "2026-12-02T14:34:32Z",
-       "views": 1326,
+       "views": 1320,
        "likes": 40,
        "comments": 0,
        "thumb": "https://i.ytimg.com/vi/rRsWcwjEjnA/mqdefault.jpg"
@@ -409,7 +408,7 @@
      ],
      "notes": [],
      "error": null,
-     "fetched_at": "2026-12-06T06:46:22Z",
+     "fetched_at": "2026-12-06T08:02:47Z",
      "channel_id": "UCJu9uDiwC2XOug0s7kkzZ3g",
      "title": "Titan Station",
      "oauth": {
@@ -608,7 +607,7 @@
       "Aparat public API gives views; likes/comments are not exposed"
      ],
      "error": null,
-     "fetched_at": "2026-12-06T06:46:31Z",
+     "fetched_at": "2026-12-06T08:02:55Z",
      "title": "TitanStation",
      "avatar_src": "https://static.cdn.asset.aparat.com/profile-photo/44223974-410983-m.jpg",
      "avatar_hash": "b9d44d32",
@@ -626,16 +625,16 @@
      "followers_approx": false,
      "posts": 24,
      "total_views": null,
-     "total_likes": 610,
+     "total_likes": 612,
      "avatar": "data/avatars/titan-station-tiktok.jpg",
      "recent": [],
      "notes": [
       "TikTok profile page exposes totals only; per-video stats and dates are not available"
      ],
      "error": null,
-     "fetched_at": "2026-12-06T06:46:36Z",
+     "fetched_at": "2026-12-06T08:03:02Z",
      "title": "Titan Station",
-     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c955d53179075f2ea6e7a662854c87b9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=23a7c728&x-expires=1796709600&x-signature=C8P%2B%2BTIyHoTe526SHgagmWMFJ5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c955d53179075f2ea6e7a662854c87b9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b3c25097&x-expires=1796716800&x-signature=fkruxQdhySp2BRuftwC1CompQPs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
      "avatar_hash": "0bcaae2b",
      "last_post_at": null,
      "last_change_at": "2026-12-05T17:27:53Z"
@@ -652,7 +651,7 @@
      "handle": "fancatstic.four",
      "url": "https://www.instagram.com/fancatstic.four/",
      "ok": true,
-     "stale": true,
+     "stale": false,
      "source": "Instagram public profile embed",
      "followers": 0,
      "followers_approx": false,
@@ -673,7 +672,7 @@
        "views": null,
        "likes": 3,
        "comments": 0,
-       "thumb": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/869454061_18148721416559412_7663275396056789761_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAxODExODQxNDM5MDQyNzM1Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODcuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=iR5Wy-OZOPIQ7kNvwF-qsQh&_nc_oc=AdrI8bmJ4LuWWGXBhk1TsHZ6yxzQBJ3jlwjuRy4V5WYnEG6kPhfjE9lLbNAj-3bsh-Q&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=-ptY0u-Rrj9rI5YqxwTuHw&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQUfusUzuK7TOKOHDk9Ukb0OxpKSSvKfEBaP4XIG8Xpq_g&oe=6B1ABAB1"
+       "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/869454061_18148721416559412_7663275396056789761_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAxODExODQxNDM5MDQyNzM1Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODcuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=iR5Wy-OZOPIQ7kNvwElwoLR&_nc_oc=Ado4eyUgp8SJ2xGP52mJD5Nw5zx8QNskc6FkHVi_RD3upmk2o2ditbEnLGcNpPxsvDQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=cX3s0R7m2mJFKkEFa1M1dQ&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQUJK89XS0mp5snSF464lcfrA5StDQq9wZ__h4MJM641Eg&oe=6B1AF2F1"
       },
       {
        "shares": null,
@@ -687,20 +686,19 @@
        "views": null,
        "likes": 3,
        "comments": 0,
-       "thumb": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/864436014_18146873614559412_1409284490367873761_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNDg2NjczNTU2NzMzNjMzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=WEFvV1jYBVUQ7kNvwHmoEfd&_nc_oc=AdppVO6HquaqGpy_S_OBnjaVjK6rjIFz9YJIAvvPoJxlRpkA8pa5satOdWp91CzIgSo&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=-ptY0u-Rrj9rI5YqxwTuHw&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQW634zUGGPFglfT2_2bL5L1FDtRhSq67zJ-Rw0qJ9xajg&oe=6B1ACC6F"
+       "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/864436014_18146873614559412_1409284490367873761_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNDg2NjczNTU2NzMzNjMzMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=WEFvV1jYBVUQ7kNvwExqH2X&_nc_oc=AdqNE4516LLG2iEWOdmRt5D-IwSEzG0lKqZg9uCnwmSz0AhdKsQ9ma-sMz4cuSUjsBk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=cX3s0R7m2mJFKkEFa1M1dQ&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQXVVoV3FPlK7ogGx1U2b3paZ3wFmZRdfugA0PtFCh_KEw&oe=6B1B04AF"
       }
      ],
      "notes": [
       "public embed page: views/shares/saves need the Graph API token"
      ],
-     "error": "RuntimeError: public profile endpoint blocked (HTTP 429, text/plain); profile page HTTP 302",
-     "fetched_at": "2026-12-06T05:45:22Z",
+     "error": null,
+     "fetched_at": "2026-12-06T08:03:07Z",
      "title": "FanCATstic Four",
-     "avatar_src": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/865790531_18146699743559412_6123876643222820661_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GEPqmjP0fg-IU3hAADWXm39cYfxUbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=jMjr798d8hAQ7kNvwEP7f_W&_nc_oc=AdoSYzcKZdUQIxJ84mM40xT4yyDthDyb0VBBsWKuE0pGvijtS8npQNqikjRwNy40jXY&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=-ptY0u-Rrj9rI5YqxwTuHw&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQV5gbweX-hZwgUXzmFUo25LMfkLj6E92ogg5GwVXuNSWg&oe=6B1ADE8A",
+     "avatar_src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/865790531_18146699743559412_6123876643222820661_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GEPqmjP0fg-IU3hAADWXm39cYfxUbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=jMjr798d8hAQ7kNvwHjlLoR&_nc_oc=AdrA1Skm2C8tLztv7J4I0mqnoDcBQ90v0mxvVXgTHPODAIXHIbr2vC1Bzv_tp8e6R6E&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=cX3s0R7m2mJFKkEFa1M1dQ&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX0lQ1SZa5nFgxbaBwaQ2XlhNy9FGXx37VfH3dXptIBvQ&oe=6B1ADE8A",
      "avatar_hash": "b9a2cb22",
      "last_post_at": "2026-10-28T19:51:16Z",
-     "last_change_at": "2026-11-14T13:43:05Z",
-     "last_attempt_at": "2026-12-06T06:46:47Z"
+     "last_change_at": "2026-11-14T13:43:05Z"
     },
     "youtube": {
      "platform": "youtube",
@@ -747,7 +745,7 @@
      ],
      "notes": [],
      "error": null,
-     "fetched_at": "2026-12-06T06:46:57Z",
+     "fetched_at": "2026-12-06T08:03:20Z",
      "channel_id": "UCIQ32GL3mxkGKJoxToCrMDg",
      "title": "FanCATstic Four",
      "oauth": {
@@ -777,7 +775,7 @@
       "Aparat public API gives views; likes/comments are not exposed"
      ],
      "error": null,
-     "fetched_at": "2026-12-06T06:47:05Z",
+     "fetched_at": "2026-12-06T08:03:29Z",
      "title": "گربه‌ها",
      "avatar_src": "https://www.aparat.com/public/public/aparat/img/global/avatar-is-channel.png",
      "avatar_hash": null,
@@ -802,9 +800,9 @@
       "TikTok profile page exposes totals only; per-video stats and dates are not available"
      ],
      "error": null,
-     "fetched_at": "2026-12-06T06:47:08Z",
+     "fetched_at": "2026-12-06T08:03:33Z",
      "title": "FanCATstic Four",
-     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/b3dedad19043203bd37d3f9469f147a8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b540bd31&x-expires=1796709600&x-signature=Vf7W8ksZKr5dPRZ6r%2BHBJP2jDtQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/b3dedad19043203bd37d3f9469f147a8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2f700319&x-expires=1796716800&x-signature=gBmJqyqz8ktwh0IjYBd3hp8NJuo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
      "avatar_hash": null,
      "last_post_at": null,
      "last_change_at": null
@@ -821,7 +819,7 @@
      "handle": "shode.dige",
      "url": "https://www.instagram.com/shode.dige/",
      "ok": true,
-     "stale": true,
+     "stale": false,
      "source": "Instagram public profile embed",
      "followers": 0,
      "followers_approx": false,
@@ -842,7 +840,7 @@
        "views": null,
        "likes": 2,
        "comments": 0,
-       "thumb": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/915698702_18142779679658586_830791210003998054_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDQ1MTQxMTYxNzk1Njc4ODE4MTQyNzc5Njc2NjU4NTg2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=8_ZdlBfx0r8Q7kNvwEnBOJX&_nc_oc=AdoFdukCn9-93v44LXDOvJXpca3lDhO8Fj-0QzBgSwid15JEOZfhEbUPTIIFaA6GsK8&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=w_12V_h9BCG0wKlrUC7mdg&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQUtf3lLceJCQmihmYhS1lL_ftPzKdINIUNdYVK5zFyOgQ&oe=6B1AD188"
+       "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/915698702_18142779679658586_830791210003998054_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDQ1MTQxMTYxNzk1Njc4ODE4MTQyNzc5Njc2NjU4NTg2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=8_ZdlBfx0r8Q7kNvwGSs-Vc&_nc_oc=AdqNc4PNannZQFp5fjZ7YPqquYpRURTYq5E4NhMatvyYjymwU0IGtlr6xj6kuSo2jHw&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=aXW5XjduO2gGq5V6dnmGVA&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQUgl_67K17h5tIM9fopz1WyQj7LxD9L7m8WVpsrxdtNuA&oe=6B1AD188"
       },
       {
        "shares": null,
@@ -856,7 +854,7 @@
        "views": null,
        "likes": 3,
        "comments": 0,
-       "thumb": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/918095016_18142588219658586_6265231580763947791_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzczODgzMzk1NDU5ODQ3NzE4MTQyNTg4MjE2NjU4NTg2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=gJOyL-iH4BQQ7kNvwEWsg3S&_nc_oc=AdoPWyDf67H3Nnl9DJE2bO_72C8VY5P9oYRvUAo2gkOKSGNikxEYnVk4foLQEKbdOdw&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=w_12V_h9BCG0wKlrUC7mdg&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQUVHsZYO0SYMld3f2xrRK1_2wrK3efZ8yEFc6A-dj4aOA&oe=6B1AB6FF"
+       "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/918095016_18142588219658586_6265231580763947791_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzczODgzMzk1NDU5ODQ3NzE4MTQyNTg4MjE2NjU4NTg2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=gJOyL-iH4BQQ7kNvwG30-X6&_nc_oc=AdoP01K80zHuPxML3Kd2l5KNTTh0VGQkBa0cqM4UW3gAdkI5iXNnBsZMHyt1bOjdkzA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=aXW5XjduO2gGq5V6dnmGVA&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQXbf153ZAygZMaDeV2d2TsPeQYPBmykK2voi_kZ500f6g&oe=6B1AEF3F"
       },
       {
        "shares": null,
@@ -870,7 +868,7 @@
        "views": null,
        "likes": 0,
        "comments": 0,
-       "thumb": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/902621298_18141084844658586_6815872351226973187_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTUyMzM3MjA3MzI3MzE1OTE4MTQxMDg0ODQxNjU4NTg2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=wnaUJ0A07r0Q7kNvwFPxYRH&_nc_oc=AdqTpCzYzUyo3Vx9LVfY7NwGYTihoTJPq2ebY_U0NrjtEPakPIdAcHF6MoIJ0t9a4FY&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=w_12V_h9BCG0wKlrUC7mdg&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQUhwAlKItB6neV-gtqk9HnUB7WKGQbKPOrkFGpDqw9t_g&oe=6B1AD76A"
+       "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/902621298_18141084844658586_6815872351226973187_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTUyMzM3MjA3MzI3MzE1OTE4MTQxMDg0ODQxNjU4NTg2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=wnaUJ0A07r0Q7kNvwHv-g86&_nc_oc=AdpiadAMAKQc_1T2HmtNmMVlzclL3RD6OR34YRKBDsgIObeKT0qHkN8tB9wFbJVkTnI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=aXW5XjduO2gGq5V6dnmGVA&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQVmVeKt7jr-VfeFEGdHIUMVfdmut9d0b-iNuj6Th43e7w&oe=6B1AD76A"
       },
       {
        "shares": null,
@@ -884,7 +882,7 @@
        "views": null,
        "likes": 0,
        "comments": 0,
-       "thumb": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/862574990_18134949511658586_8307430474085193365_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNDE1NzQxMDkzMTI5NTI0NDE4MTM0OTQ5NTE0NjU4NTg2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=Ojqgv9cjVygQ7kNvwEO7MdB&_nc_oc=AdoOUBohiyATXt3rt8huSk8gD_t1Al8pi-c_QmTaee1gWrokT1Ph4R4SKBgXsxIzrq8&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=w_12V_h9BCG0wKlrUC7mdg&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQXvYpgH-NYdidQzTDU6wUKxKKLkiEr3MbNM2vCblj-iNw&oe=6B1AB85A"
+       "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/862574990_18134949511658586_8307430474085193365_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNDE1NzQxMDkzMTI5NTI0NDE4MTM0OTQ5NTE0NjU4NTg2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=Ojqgv9cjVygQ7kNvwGWa3hE&_nc_oc=AdoZDB_z_o-Bf1HbpegDbMEJL0UZI_bEku0amcRFDA09PrlKOPSvYeanUy0xMdOEapk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=aXW5XjduO2gGq5V6dnmGVA&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQXivfsseykeYPtzSJoysghHDDSusBxIMdGjXAlaMKufsA&oe=6B1AF09A"
       },
       {
        "shares": null,
@@ -898,7 +896,7 @@
        "views": null,
        "likes": 0,
        "comments": 0,
-       "thumb": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/856541287_1485659560040769_1206582600954834217_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMTU1OTMyNDI0MDAwMTE1Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBU3Z0WFo0M29XIn0%3D&_nc_ohc=noO91usvrQYQ7kNvwG9UKtC&_nc_oc=Ado262V0pFFaXM55Z1WrwulJyu2WEZEY3zl04vdoQ_blszciDqgGmHIHGAv6T01I92Y&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=w_12V_h9BCG0wKlrUC7mdg&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&oh=00_AQWFOvDopq1NgyKlqAvRYGZry92B0LEWpAYIDvi8MTkuZQ&oe=6B1AD301"
+       "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/856541287_1485659560040769_1206582600954834217_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMTU1OTMyNDI0MDAwMTE1Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBU3Z0WFo0M29XIn0%3D&_nc_ohc=noO91usvrQYQ7kNvwEVbIb-&_nc_oc=Adq7xCe0Cv6d9RyxxxDv4jCu5-2XNB09nNbdVqdVjRerpvzgxKB00ralZ0jPASRzoNs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=aXW5XjduO2gGq5V6dnmGVA&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&oh=00_AQUEZv1fssAnLCHhTIIjAq9BtqlEtASuRH56Kr6JSAsmCg&oe=6B1AD301"
       },
       {
        "shares": null,
@@ -912,20 +910,19 @@
        "views": null,
        "likes": 0,
        "comments": 0,
-       "thumb": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/851059255_18133447729658586_8028663002118669386_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMDg0Nzk4ODQ5MzE4MzM5NDE4MTMzNDQ3NzI2NjU4NTg2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=fMCyr4kBBVAQ7kNvwHR3Nfb&_nc_oc=Adr3kATX0F70k2-woxxQMC-mEl2R6jJMAt0rB8rfUetb4WhOWmJkUiTepS28nUyJhR8&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=w_12V_h9BCG0wKlrUC7mdg&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQWEi2Oo1BEoRjwtpTD5RD8NgY4YXZ-UHdF95FHoqZacTA&oe=6B1ACBF1"
+       "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/851059255_18133447729658586_8028663002118669386_n.jpg?stp=dst-jpg_e35_p640x640_sh2.08_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMDg0Nzk4ODQ5MzE4MzM5NDE4MTMzNDQ3NzI2NjU4NTg2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzAuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMuIUFTdm9jREY2dXkifQ%3D%3D&_nc_ohc=fMCyr4kBBVAQ7kNvwE60-VZ&_nc_oc=AdohlABytwg6Yx4DUTD1kuEXVeYjlWlSjt-T67otp7amR-GVgLX_Z5F7s5givAarzx4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=aXW5XjduO2gGq5V6dnmGVA&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQgVBCUEAAAA&oh=00_AQXd0vbQerJ-g5jspaytE9PIErG7ERcQY1KGuaA1-VgPfg&oe=6B1B0431"
       }
      ],
      "notes": [
       "public embed page: views/shares/saves need the Graph API token"
      ],
-     "error": "RuntimeError: public profile endpoint blocked (HTTP 429, text/plain); profile page HTTP 302",
-     "fetched_at": "2026-12-06T05:45:52Z",
+     "error": null,
+     "fetched_at": "2026-12-06T08:03:38Z",
      "title": "شده دیگه",
-     "avatar_src": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-19/848761464_18131557753658586_2797834758613838046_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GHgSlzLanCFDjmpAAN4oa6-j59MmbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=4_7i192dp9UQ7kNvwHw09DS&_nc_oc=AdosjA-IyPS-agaWsK-w9XegWPIMv-rO18ZQEIpTGmqcHCZp4eiDSjhYScR0UaNGoh8&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=w_12V_h9BCG0wKlrUC7mdg&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUaS6lq6C4GFiE_-NTymDlq6Adth-Hm-IEifcr8iU4SDg&oe=6B1AB7F2",
+     "avatar_src": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/848761464_18131557753658586_2797834758613838046_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GHgSlzLanCFDjmpAAN4oa6-j59MmbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=4_7i192dp9UQ7kNvwGWxoLp&_nc_oc=AdpoqH9U3yYL4yq8KLS8pwkQP3kmCBr1V6V_Xy1q7iz5ddbDVhmhSKpof9nTaK-G-DQ&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=aXW5XjduO2gGq5V6dnmGVA&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVra9EG_PZ2XX0hHKNtKwbMqkii9-mXCGz7KXxlbv_09w&oe=6B1AF032",
      "avatar_hash": "1358dbc3",
      "last_post_at": "2026-11-20T08:42:14Z",
-     "last_change_at": "2026-11-20T09:06:06Z",
-     "last_attempt_at": "2026-12-06T06:47:19Z"
+     "last_change_at": "2026-11-20T09:06:06Z"
     },
     "youtube": {
      "platform": "youtube",
@@ -972,7 +969,7 @@
      ],
      "notes": [],
      "error": null,
-     "fetched_at": "2026-12-06T06:47:29Z",
+     "fetched_at": "2026-12-06T08:03:52Z",
      "channel_id": "UCy_RFO09PBC9RhAqtgMf_Eg",
      "title": "شده دیگه",
      "oauth": {
@@ -1002,7 +999,7 @@
       "Aparat public API gives views; likes/comments are not exposed"
      ],
      "error": null,
-     "fetched_at": "2026-12-06T06:47:38Z",
+     "fetched_at": "2026-12-06T08:04:00Z",
      "title": "شده دیگه",
      "avatar_src": "https://www.aparat.com/public/public/aparat/img/global/avatar-is-channel.png",
      "avatar_hash": null,
@@ -1027,9 +1024,9 @@
       "TikTok profile page exposes totals only; per-video stats and dates are not available"
      ],
      "error": null,
-     "fetched_at": "2026-12-06T06:47:40Z",
+     "fetched_at": "2026-12-06T08:04:03Z",
      "title": "Shode Dige",
-     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/fe65c9b20b6b166a26a945c355644dca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=43315b25&x-expires=1796709600&x-signature=fDHoq8zJEru2B%2Fm%2F3OqvYudBGW8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/fe65c9b20b6b166a26a945c355644dca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d0ed0dd4&x-expires=1796716800&x-signature=qtCq%2FjmFhXqB8L%2FxFru%2FE5GqTug%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
      "avatar_hash": null,
      "last_post_at": null,
      "last_change_at": "2026-11-20T18:42:36Z"
@@ -1046,7 +1043,7 @@
      "handle": "pretimetv",
      "url": "https://www.instagram.com/pretimetv/",
      "ok": true,
-     "stale": true,
+     "stale": false,
      "source": "Instagram public profile embed",
      "followers": 0,
      "followers_approx": false,
@@ -1058,14 +1055,13 @@
      "notes": [
       "public embed page: views/shares/saves need the Graph API token"
      ],
-     "error": "RuntimeError: public profile endpoint blocked (HTTP 429, text/plain); profile page HTTP 302",
-     "fetched_at": "2026-12-06T05:46:21Z",
+     "error": null,
+     "fetched_at": "2026-12-06T08:04:09Z",
      "title": "Pre Time",
-     "avatar_src": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-19/911554048_17941731849148162_6198695175747799583_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GAA2VTYCF4b56L0-AB8KYJVrMAZWbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=HbnTg15XePsQ7kNvwGx9ibS&_nc_oc=AdoBJbMAGt0iLZg8Ehzhe_zGdeX5lCkGRRe-eQGa6rlEODVp16cS4-bY3NTBbtYR0OI&_nc_zt=24&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=r-Vtckxm63Xk270qs9fNCg&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQX0PBCHZjHUYjk5rA90lBcDyaB9Gj9e-y1SvTH7TPb9eA&oe=6B1AC960",
+     "avatar_src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/911554048_17941731849148162_6198695175747799583_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GAA2VTYCF4b56L0-AB8KYJVrMAZWbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=HbnTg15XePsQ7kNvwHM13EH&_nc_oc=AdoYjIZdTA-nUyMuQNoRo2dkyL5eeAGfVNICnpgpguQGxApUtVmUdpV5ftWhpR4w0Vc&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=5v__ka9f8D74WFYD_kLA0A&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWogmwLW5RnUKIWY31NHoj90187tJ-xkeLHaD-rbJQ6lg&oe=6B1B01A0",
      "avatar_hash": "382daa6d",
      "last_post_at": null,
-     "last_change_at": null,
-     "last_attempt_at": "2026-12-06T06:47:51Z"
+     "last_change_at": null
     },
     "youtube": {
      "platform": "youtube",
@@ -1083,7 +1079,7 @@
      "recent": [],
      "notes": [],
      "error": null,
-     "fetched_at": "2026-12-06T06:47:59Z",
+     "fetched_at": "2026-12-06T08:04:19Z",
      "channel_id": "UCgByc7LjKGswrjkXavPJoxA",
      "title": "PreTime",
      "oauth": {
@@ -1113,7 +1109,7 @@
       "Aparat public API gives views; likes/comments are not exposed"
      ],
      "error": null,
-     "fetched_at": "2026-12-06T06:48:07Z",
+     "fetched_at": "2026-12-06T08:04:27Z",
      "title": "اساطیر ایران",
      "avatar_src": "https://www.aparat.com/public/public/aparat/img/global/avatar-is-channel.png",
      "avatar_hash": null,
@@ -1138,9 +1134,9 @@
       "TikTok profile page exposes totals only; per-video stats and dates are not available"
      ],
      "error": null,
-     "fetched_at": "2026-12-06T06:48:10Z",
+     "fetched_at": "2026-12-06T08:04:30Z",
      "title": "Pre Time TV",
-     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/806dba1c0cdc5f20298bffd9cdf13d49~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=601abed6&x-expires=1796709600&x-signature=%2BQt8RCrMBEPSDmi%2FFVeK9r5md58%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+     "avatar_src": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/806dba1c0cdc5f20298bffd9cdf13d49~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=cf947bd1&x-expires=1796716800&x-signature=XM00q2w8RAewOWbkFfVJmeT7%2FFs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
      "avatar_hash": "33cf2dd9",
      "last_post_at": null,
      "last_change_at": null
@@ -1149,7 +1145,7 @@
   }
  },
  "summary": {
-  "ok": 15,
-  "failed": 5
+  "ok": 19,
+  "failed": 1
  }
 }
