@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T10:06:06Z",
+ "updated_at": "2026-12-11T11:40:36Z",
  "timezone": "Asia/Tehran",
  "pages": {
   "hamrah-seller": {
@@ -24,7 +24,7 @@
      "notes": [],
      "error": "RuntimeError: public profile endpoint blocked (HTTP 429, text/plain); profile page HTTP 302",
      "fetched_at": null,
-     "last_attempt_at": "2026-12-11T10:06:14Z",
+     "last_attempt_at": "2026-12-11T11:40:44Z",
      "last_post_at": null,
      "last_change_at": null
     },
@@ -44,7 +44,7 @@
      "recent": [],
      "notes": [],
      "error": null,
-     "fetched_at": "2026-12-11T10:06:22Z",
+     "fetched_at": "2026-12-11T11:40:52Z",
      "channel_id": "UC8qU5BbC-KmKVXgsKklGikw",
      "title": "Hamrah Seller",
      "oauth": {
@@ -74,7 +74,7 @@
       "Aparat public API gives views; likes/comments are not exposed"
      ],
      "error": null,
-     "fetched_at": "2026-12-11T10:06:30Z",
+     "fetched_at": "2026-12-11T11:41:00Z",
      "title": "Hamrah Seller",
      "avatar_src": "https://www.aparat.com/public/public/aparat/img/global/avatar-is-channel.png",
      "avatar_hash": null,
@@ -99,9 +99,9 @@
       "TikTok profile page exposes totals only; per-video stats and dates are not available"
      ],
      "error": null,
-     "fetched_at": "2026-12-11T10:06:33Z",
+     "fetched_at": "2026-12-11T11:41:03Z",
      "title": "Hamrah Seller",
-     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/32eee754abab99a61c461357d77ab5b8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b0160dec&x-expires=1797156000&x-signature=s05qzWjIcIF9%2BFxLHC0gEida1uI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/32eee754abab99a61c461357d77ab5b8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=799bfef7&x-expires=1797159600&x-signature=Niol8YCOE81Qr41LvBuC37%2Fp590%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
      "avatar_hash": null,
      "last_post_at": null,
      "last_change_at": null
@@ -118,7 +118,7 @@
      "handle": "titanstation",
      "url": "https://www.instagram.com/titanstation/",
      "ok": true,
-     "stale": false,
+     "stale": true,
      "source": "Instagram public profile embed",
      "followers": 51,
      "followers_approx": false,
@@ -215,13 +215,14 @@
      "notes": [
       "public embed page: views/shares/saves need the Graph API token"
      ],
-     "error": null,
+     "error": "RuntimeError: public profile endpoint blocked (HTTP 429, text/plain); profile page HTTP 302",
      "fetched_at": "2026-12-11T10:06:39Z",
      "title": "TitanStation | داستان‌های روانشناسی",
      "avatar_src": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/899689915_18128011468825834_4868610862395548308_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GLstoDXqZBWUVGdAAJTiscrIx5BDbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MDAuQzMifQ%3D%3D&_nc_ohc=DfXab9uNFvoQ7kNvwFlPNQM&_nc_oc=AdpZAfYuWkwD9rAOTvc26nLLKR_uXusIllqsuViGRd7kEeYGyo_UvH7pWDmURE5pIqs&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=Fa8kjEnpK6O5KwPJkXVdvA&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQU76LzDUbRzu2bZQGWxHAZ__XG4RVnVxicNLtAbTzeN8A&oe=6B218DC2",
      "avatar_hash": "395d9571",
      "last_post_at": "2026-12-09T07:59:22Z",
-     "last_change_at": "2026-12-09T08:53:56Z"
+     "last_change_at": "2026-12-09T08:53:56Z",
+     "last_attempt_at": "2026-12-11T11:41:14Z"
     },
     "youtube": {
      "platform": "youtube",
@@ -274,7 +275,7 @@
        "title": "حرف بابام؛ چرا دیگه بهت نمی‌گه؟",
        "url": "https://www.youtube.com/watch?v=oKXT6AH6Be4",
        "published": "2026-12-07T09:40:47Z",
-       "views": 1477,
+       "views": 1478,
        "likes": 52,
        "comments": 0,
        "thumb": "https://i.ytimg.com/vi/oKXT6AH6Be4/mqdefault.jpg"
@@ -408,7 +409,7 @@
      ],
      "notes": [],
      "error": null,
-     "fetched_at": "2026-12-11T10:06:52Z",
+     "fetched_at": "2026-12-11T11:41:24Z",
      "channel_id": "UCJu9uDiwC2XOug0s7kkzZ3g",
      "title": "Titan Station",
      "oauth": {
@@ -607,7 +608,7 @@
       "Aparat public API gives views; likes/comments are not exposed"
      ],
      "error": null,
-     "fetched_at": "2026-12-11T10:07:01Z",
+     "fetched_at": "2026-12-11T11:41:33Z",
      "title": "TitanStation",
      "avatar_src": "https://static.cdn.asset.aparat.com/profile-photo/44223974-410983-m.jpg",
      "avatar_hash": "b9d44d32",
@@ -632,9 +633,9 @@
       "TikTok profile page exposes totals only; per-video stats and dates are not available"
      ],
      "error": null,
-     "fetched_at": "2026-12-11T10:07:08Z",
+     "fetched_at": "2026-12-11T11:41:39Z",
      "title": "Titan Station",
-     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c955d53179075f2ea6e7a662854c87b9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=a87781bf&x-expires=1797156000&x-signature=n2KJGv1Be3pcaAu19BXY2hM659A%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c955d53179075f2ea6e7a662854c87b9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d195525e&x-expires=1797159600&x-signature=S%2FJ2w9UkAszFH%2BL%2Fh6d0USqxITo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
      "avatar_hash": "0bcaae2b",
      "last_post_at": null,
      "last_change_at": "2026-12-09T08:53:56Z"
@@ -651,7 +652,7 @@
      "handle": "fancatstic.four",
      "url": "https://www.instagram.com/fancatstic.four/",
      "ok": true,
-     "stale": false,
+     "stale": true,
      "source": "Instagram public profile embed",
      "followers": 0,
      "followers_approx": false,
@@ -734,13 +735,14 @@
      "notes": [
       "public embed page: views/shares/saves need the Graph API token"
      ],
-     "error": null,
+     "error": "RuntimeError: public profile endpoint blocked (HTTP 429, text/plain); profile page HTTP 302",
      "fetched_at": "2026-12-11T10:07:13Z",
      "title": "FanCATstic Four",
      "avatar_src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/865790531_18146699743559412_6123876643222820661_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GEPqmjP0fg-IU3hAADWXm39cYfxUbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=JUKpmkIj9AAQ7kNvwHEWf04&_nc_oc=Adr3WYcCC8qNX_eRD0kzn3l0PRLvKgRJZEXpnFVvd3xVt56w-tkUzO-d8_aYI8hlzFM&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=RTkGzmZzwvaYYAs5SmfnQA&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWcLzLbJ9BakC1DNTArlAKqEQUwA9xuXSD_s_plXNUwvw&oe=6B21AE4A",
      "avatar_hash": "b9a2cb22",
      "last_post_at": "2026-12-09T09:19:28Z",
-     "last_change_at": "2026-12-09T10:52:32Z"
+     "last_change_at": "2026-12-09T10:52:32Z",
+     "last_attempt_at": "2026-12-11T11:41:49Z"
     },
     "youtube": {
      "platform": "youtube",
@@ -815,7 +817,7 @@
      ],
      "notes": [],
      "error": null,
-     "fetched_at": "2026-12-11T10:07:26Z",
+     "fetched_at": "2026-12-11T11:42:00Z",
      "channel_id": "UCIQ32GL3mxkGKJoxToCrMDg",
      "title": "FanCATstic Four",
      "oauth": {
@@ -845,7 +847,7 @@
       "Aparat public API gives views; likes/comments are not exposed"
      ],
      "error": null,
-     "fetched_at": "2026-12-11T10:07:35Z",
+     "fetched_at": "2026-12-11T11:42:08Z",
      "title": "گربه‌ها",
      "avatar_src": "https://www.aparat.com/public/public/aparat/img/global/avatar-is-channel.png",
      "avatar_hash": null,
@@ -870,9 +872,9 @@
       "TikTok profile page exposes totals only; per-video stats and dates are not available"
      ],
      "error": null,
-     "fetched_at": "2026-12-11T10:07:39Z",
+     "fetched_at": "2026-12-11T11:42:11Z",
      "title": "FanCATstic Four",
-     "avatar_src": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/b3dedad19043203bd37d3f9469f147a8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=1341664a&x-expires=1797156000&x-signature=wYWu0qF0DvgHCOPhu5MFaunwq%2FA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/b3dedad19043203bd37d3f9469f147a8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=1f30077d&x-expires=1797159600&x-signature=xpNa8P57WmvaDDDC5Nr66nC0kIo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
      "avatar_hash": null,
      "last_post_at": null,
      "last_change_at": "2026-12-09T10:52:32Z"
@@ -889,7 +891,7 @@
      "handle": "shode.dige",
      "url": "https://www.instagram.com/shode.dige/",
      "ok": true,
-     "stale": false,
+     "stale": true,
      "source": "Instagram public profile embed",
      "followers": 0,
      "followers_approx": false,
@@ -986,13 +988,14 @@
      "notes": [
       "public embed page: views/shares/saves need the Graph API token"
      ],
-     "error": null,
+     "error": "RuntimeError: public profile endpoint blocked (HTTP 429, text/plain); profile page HTTP 302",
      "fetched_at": "2026-12-11T10:07:44Z",
      "title": "شده دیگه",
      "avatar_src": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-19/848761464_18131557753658586_2797834758613838046_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GHgSlzLanCFDjmpAAN4oa6-j59MmbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=HaYoR_AUJWQQ7kNvwEqfmx0&_nc_oc=AdoE0Vz9IvYcubDIJIG6uuRUl8cOhKjFGfxC9B6HJWmxV_zFSPpzmqLxiCmlyTp0VYY&_nc_zt=24&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=TO4UMqpzglOkT85OsbYN7Q&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXPlhMFWgtjJmWmjoqVXr3oA5kjUhs0ByhSq-FQ2NoL2Q&oe=6B2187B2",
      "avatar_hash": "1358dbc3",
      "last_post_at": "2026-11-20T08:42:14Z",
-     "last_change_at": "2026-11-20T09:06:06Z"
+     "last_change_at": "2026-11-20T09:06:06Z",
+     "last_attempt_at": "2026-12-11T11:42:21Z"
     },
     "youtube": {
      "platform": "youtube",
@@ -1039,7 +1042,7 @@
      ],
      "notes": [],
      "error": null,
-     "fetched_at": "2026-12-11T10:07:57Z",
+     "fetched_at": "2026-12-11T11:42:32Z",
      "channel_id": "UCy_RFO09PBC9RhAqtgMf_Eg",
      "title": "شده دیگه",
      "oauth": {
@@ -1069,7 +1072,7 @@
       "Aparat public API gives views; likes/comments are not exposed"
      ],
      "error": null,
-     "fetched_at": "2026-12-11T10:08:06Z",
+     "fetched_at": "2026-12-11T11:42:40Z",
      "title": "شده دیگه",
      "avatar_src": "https://www.aparat.com/public/public/aparat/img/global/avatar-is-channel.png",
      "avatar_hash": null,
@@ -1094,9 +1097,9 @@
       "TikTok profile page exposes totals only; per-video stats and dates are not available"
      ],
      "error": null,
-     "fetched_at": "2026-12-11T10:08:09Z",
+     "fetched_at": "2026-12-11T11:42:43Z",
      "title": "Shode Dige",
-     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/fe65c9b20b6b166a26a945c355644dca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=df5ca01f&x-expires=1797156000&x-signature=Jn9jqQ4aDpf%2FIY6o9OumQTLKwng%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/fe65c9b20b6b166a26a945c355644dca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=8f3c8545&x-expires=1797159600&x-signature=tUBYUrch6D3KhO%2Fd6PbMj6juJ20%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
      "avatar_hash": null,
      "last_post_at": null,
      "last_change_at": "2026-11-20T18:42:36Z"
@@ -1113,7 +1116,7 @@
      "handle": "pretimetv",
      "url": "https://www.instagram.com/pretimetv/",
      "ok": true,
-     "stale": false,
+     "stale": true,
      "source": "Instagram public profile embed",
      "followers": 0,
      "followers_approx": false,
@@ -1125,13 +1128,14 @@
      "notes": [
       "public embed page: views/shares/saves need the Graph API token"
      ],
-     "error": null,
+     "error": "RuntimeError: public profile endpoint blocked (HTTP 429, text/plain); profile page HTTP 302",
      "fetched_at": "2026-12-11T10:08:14Z",
      "title": "Pre Time",
      "avatar_src": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-19/911554048_17941731849148162_6198695175747799583_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GAA2VTYCF4b56L0-AB8KYJVrMAZWbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=OdSs4QXlmyEQ7kNvwFwPpDM&_nc_oc=AdqpghGVcT_fE8NKU-Bt_Bu7HSsvscdOoJ3Do_HOJCvUpXACKvQTtIMqmI3CIRTXA-g&_nc_zt=24&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=WGXxs3YpTXC2MY3TWbGVeQ&_nc_ss=7370f&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVhvm2vu3MYjzMp13DXtJ5I5eIT1XiGZbiNSeHSRcZrAw&oe=6B219920",
      "avatar_hash": "382daa6d",
      "last_post_at": null,
-     "last_change_at": null
+     "last_change_at": null,
+     "last_attempt_at": "2026-12-11T11:42:54Z"
     },
     "youtube": {
      "platform": "youtube",
@@ -1149,7 +1153,7 @@
      "recent": [],
      "notes": [],
      "error": null,
-     "fetched_at": "2026-12-11T10:08:25Z",
+     "fetched_at": "2026-12-11T11:43:02Z",
      "channel_id": "UCgByc7LjKGswrjkXavPJoxA",
      "title": "PreTime",
      "oauth": {
@@ -1179,7 +1183,7 @@
       "Aparat public API gives views; likes/comments are not exposed"
      ],
      "error": null,
-     "fetched_at": "2026-12-11T10:08:33Z",
+     "fetched_at": "2026-12-11T11:43:10Z",
      "title": "اساطیر ایران",
      "avatar_src": "https://www.aparat.com/public/public/aparat/img/global/avatar-is-channel.png",
      "avatar_hash": null,
@@ -1204,9 +1208,9 @@
       "TikTok profile page exposes totals only; per-video stats and dates are not available"
      ],
      "error": null,
-     "fetched_at": "2026-12-11T10:08:36Z",
+     "fetched_at": "2026-12-11T11:43:13Z",
      "title": "Pre Time TV",
-     "avatar_src": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/806dba1c0cdc5f20298bffd9cdf13d49~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ced30570&x-expires=1797156000&x-signature=SlaG%2F99AItLw7KPIvFPFZTyF1Q8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+     "avatar_src": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/806dba1c0cdc5f20298bffd9cdf13d49~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=8685ab02&x-expires=1797159600&x-signature=x%2BeLjb7Fm54zG6ahHtQ17aBfa38%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
      "avatar_hash": "33cf2dd9",
      "last_post_at": null,
      "last_change_at": null
@@ -1215,7 +1219,7 @@
   }
  },
  "summary": {
-  "ok": 19,
-  "failed": 1
+  "ok": 15,
+  "failed": 5
  }
 }
