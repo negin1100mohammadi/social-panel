@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:21:58.511723+00:00",
+ "updated": "2026-12-12T10:43:23.321076+00:00",
  "pages": {
   "hamrah-seller": {
    "status": "ok",
@@ -118,13 +118,13 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 4.6,
+       "value": 4.54,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Views",
-       "value": 1713,
+       "value": 1729,
        "unit": "count"
       },
       {
@@ -142,23 +142,23 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 265.14,
+       "value": 266.79,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 10.76,
+       "value": 10.72,
        "unit": "count"
       },
       {
        "type": "reach",
        "name": "Reach",
-       "value": 1545,
+       "value": 1565,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.883Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.655Z"
     },
     {
      "id": "6b190a3215c75033616bd253",
@@ -280,7 +280,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.883Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.630Z"
     },
     {
      "id": "6b17b1faa28b87b0a42666b3",
@@ -402,7 +402,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.883Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.631Z"
     },
     {
      "id": "6b1683586a04f8c950587a66",
@@ -426,7 +426,7 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 7.13,
+       "value": 7.12,
        "unit": "percentage"
       },
       {
@@ -462,11 +462,11 @@
       {
        "type": "reach",
        "name": "Reach",
-       "value": 3607,
+       "value": 3612,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.883Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.668Z"
     },
     {
      "id": "6b167e14b74814b52a1cecd6",
@@ -646,7 +646,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.883Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.709Z"
     },
     {
      "id": "6b1445b32a341611cd7a4d3d",
@@ -768,7 +768,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.884Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.679Z"
     },
     {
      "id": "6b102bedf0480a8d700cf266",
@@ -890,7 +890,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.884Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.621Z"
     },
     {
      "id": "6b0d832d6611c43af80635cc",
@@ -1012,7 +1012,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.884Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.683Z"
     },
     {
      "id": "6b0c21a9b0c89c1e602dab3d",
@@ -1134,7 +1134,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.884Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.695Z"
     },
     {
      "id": "6b09b2f9b83ec61257e421bc",
@@ -1256,7 +1256,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.884Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.589Z"
     },
     {
      "id": "6b084ffec2ecfb8532445a66",
@@ -1378,7 +1378,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.884Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.684Z"
     },
     {
      "id": "6b07deb57cb39d7aa35b2578",
@@ -1500,7 +1500,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.884Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.681Z"
     },
     {
      "id": "6b06aac06212ba833cae657e",
@@ -1622,7 +1622,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.884Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.692Z"
     },
     {
      "id": "6b04070ebeaafcdbe0ddcbaa",
@@ -1744,7 +1744,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.884Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.711Z"
     },
     {
      "id": "6b030df111ace002372f37b3",
@@ -1808,7 +1808,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.884Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.689Z"
     },
     {
      "id": "6b02e5a515920074eab98798",
@@ -1872,7 +1872,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-12T04:58:21.884Z"
+     "metricsUpdatedAt": "2026-12-12T08:59:02.690Z"
     }
    ]
   },
