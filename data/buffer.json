@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:52:42.528563+00:00",
+ "updated": "2026-12-24T19:12:54.513853+00:00",
  "pages": {
   "hamrah-seller": {
    "status": "ok",
@@ -48,7 +48,7 @@
       {
        "type": "reactions",
        "name": "Reactions",
-       "value": 181,
+       "value": 275,
        "unit": "count"
       },
       {
@@ -60,47 +60,47 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 10.73,
+       "value": 11.33,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Views",
-       "value": 4091,
+       "value": 6029,
        "unit": "count"
       },
       {
        "type": "shares",
        "name": "Shares",
-       "value": 92,
+       "value": 168,
        "unit": "count"
       },
       {
        "type": "saves",
        "name": "Saves",
-       "value": 61,
+       "value": 93,
        "unit": "count"
       },
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 1411.98,
+       "value": 2188.4,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 25.73,
+       "value": 26.82,
        "unit": "count"
       },
       {
        "type": "reach",
        "name": "Reach",
-       "value": 3159,
+       "value": 4785,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.586Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.898Z"
     },
     {
      "id": "6b2b8dc48073b83de3a3d4ff",
@@ -164,7 +164,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.411Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.898Z"
     },
     {
      "id": "6b2b8dc48073b83de3a3d4fe",
@@ -228,7 +228,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.401Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.898Z"
     },
     {
      "id": "6b2b8dc48073b83de3a3d4fd",
@@ -258,7 +258,7 @@
       {
        "type": "views",
        "name": "Views",
-       "value": 1958,
+       "value": 1959,
        "unit": "count"
       },
       {
@@ -276,7 +276,7 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 260.66,
+       "value": 260.74,
        "unit": "count"
       },
       {
@@ -292,7 +292,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.400Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.898Z"
     },
     {
      "id": "6b2b8dc48073b83de3a3d4fc",
@@ -304,7 +304,7 @@
       {
        "type": "reactions",
        "name": "Reactions",
-       "value": 60,
+       "value": 61,
        "unit": "count"
       },
       {
@@ -316,47 +316,47 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 3.72,
+       "value": 3.74,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Views",
-       "value": 3227,
+       "value": 3247,
        "unit": "count"
       },
       {
        "type": "shares",
        "name": "Shares",
-       "value": 14,
+       "value": 15,
        "unit": "count"
       },
       {
        "type": "saves",
        "name": "Saves",
-       "value": 27,
+       "value": 26,
        "unit": "count"
       },
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 865.87,
+       "value": 872.47,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 19.03,
+       "value": 19.06,
        "unit": "count"
       },
       {
        "type": "reach",
        "name": "Reach",
-       "value": 2714,
+       "value": 2730,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.614Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.898Z"
     },
     {
      "id": "6b2b8dc48073b83de3a3d4fb",
@@ -368,7 +368,7 @@
       {
        "type": "reactions",
        "name": "Reactions",
-       "value": 34,
+       "value": 35,
        "unit": "count"
       },
       {
@@ -380,13 +380,13 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 3.7,
+       "value": 3.75,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Views",
-       "value": 2135,
+       "value": 2139,
        "unit": "count"
       },
       {
@@ -404,23 +404,23 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 513.46,
+       "value": 515.02,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 17.31,
+       "value": 17.32,
        "unit": "count"
       },
       {
        "type": "reach",
        "name": "Reach",
-       "value": 1756,
+       "value": 1758,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.398Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.898Z"
     },
     {
      "id": "6b2adcb09d73995b89222079",
@@ -432,7 +432,7 @@
       {
        "type": "reactions",
        "name": "Reactions",
-       "value": 1469,
+       "value": 1490,
        "unit": "count"
       },
       {
@@ -444,47 +444,47 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 12.41,
+       "value": 12.44,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Views",
-       "value": 32640,
+       "value": 33172,
        "unit": "count"
       },
       {
        "type": "shares",
        "name": "Shares",
-       "value": 1054,
+       "value": 1064,
        "unit": "count"
       },
       {
        "type": "saves",
        "name": "Saves",
-       "value": 563,
+       "value": 576,
        "unit": "count"
       },
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 15122.13,
+       "value": 15313.04,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 34.87,
+       "value": 34.76,
        "unit": "count"
       },
       {
        "type": "reach",
        "name": "Reach",
-       "value": 25237,
+       "value": 25547,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.593Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.898Z"
     },
     {
      "id": "6b2ace2dac7e90d1e6e7dae9",
@@ -508,59 +508,59 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 6.7,
+       "value": 6.74,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Views",
-       "value": 3628,
+       "value": 3640,
        "unit": "count"
       },
       {
        "type": "shares",
        "name": "Shares",
-       "value": 41,
+       "value": 42,
        "unit": "count"
       },
       {
        "type": "saves",
        "name": "Saves",
-       "value": 75,
+       "value": 76,
        "unit": "count"
       },
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 1000.59,
+       "value": 1001.47,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 20.15,
+       "value": 20.11,
        "unit": "count"
       },
       {
        "type": "reach",
        "name": "Reach",
-       "value": 2851,
+       "value": 2863,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.608Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.898Z"
     },
     {
      "id": "6b2a2ca68ce2727aa130190f",
-     "text": "ما بارها گفتیم «هیچی، خوبم» و بعدش دلخور شدیم که چرا طرف مقابلمون نفهمید خوب نیستیم.\n\nتوی روان‌شناسی به این الگو می‌گن توقع ذهن‌خوانی (Mind-Reading Expectation) و توهم شفافیت (Illusion of Transparency)؛ یعنی ذهنمون فکر می‌کنه حالِ درونیمون آن‌قدر واضحه که آدمِ نزدیکِ زندگیمون باید بدون یه کلمه حرف، دقیقاً بخوندش.\nوقتی هم نمی‌خونه، سکوت یا فاصله گرفتنش رو می‌ذاریم پای «بی‌تفاوتی»، در حالی که خیلی وقت‌ها فقط داره به همون «هیچی، مهم نیستِ» خودمون احترام می‌ذاره.\n\nدوست داشتن یعنی کنارِ هم بودن، نه غیب‌گویی.\n\nتو توی این موقعیت‌ها معمولاً کدومی؟\n۱) می‌گم «هیچی، خوبم» و منتظر می‌مونم خودش بفهمه\n۲) همون موقع می‌گم چی اذیتم کرده\n\n#روانشناسی #روانشناسی_رابطه #روابط_عاطفی #مهارت_ارتباطی #خودشناسی",
+     "text": "ما بارها گفتیم «هیچی، خوبم» و بعدش دلخور شدیم که چرا طرف مقابلمون نفهمید خوب نیستیم. توی روانشناسی به این الگو میگن توقع ذهنخوانی (Mind-Reading Expectation) و توهم شفافیت (Illusion of Transparency)؛ یعنی ذهنمون فکر میکنه حالِ درونیمون آنقدر واضحه که آدمِ نزدیکِ زندگیمون باید بدون یه کلمه حرف، دقیقاً بخوندش. وقتی هم نمیخونه، سکوت یا فاصله گرفتنش رو میذاریم پای «بیتفاوتی»، در حالی که خیلی وقتها فقط داره به همون «هیچی، مهم نیستِ» خودمون احترام میذاره. دوست داشتن یعنی کنارِ هم بودن، نه غیبگویی. تو توی این موقعیتها معمولاً کدومی؟ ۱) میگم «هیچی، خوبم» و منتظر میمونم خودش بفهمه ۲) همون موقع میگم چی اذیتم کرده #روانشناسی #روانشناسی_رابطه #روابط_عاطفی #مهارت_ارتباطی #خودشناسی",
      "dueAt": "2026-12-22T14:48:00.000Z",
      "channelId": "6ae48c482f1f5ed6481f63ca",
-     "externalLink": "https://tiktok.com/@titan_station/video/7722140290538032390",
+     "externalLink": "https://www.tiktok.com/@titan_station/video/7722140290538032390?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
      "metrics": [
       {
        "type": "reactions",
        "name": "Reactions",
-       "value": 14,
+       "value": 17,
        "unit": "count"
       },
       {
@@ -578,7 +578,7 @@
       {
        "type": "views",
        "name": "Video Views",
-       "value": 270,
+       "value": 324,
        "unit": "count"
       },
       {
@@ -590,23 +590,23 @@
       {
        "type": "reach",
        "name": "Reach",
-       "value": 0,
+       "value": 156,
        "unit": "count"
       },
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 69.17,
+       "value": 80.97,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 9.67,
+       "value": 9.13,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T04:20:10.792Z"
+     "metricsUpdatedAt": "2026-12-24T16:08:03.126Z"
     },
     {
      "id": "6b2a2ca463db521ce1322b2c",
@@ -630,13 +630,13 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 2.52,
+       "value": 2.51,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Views",
-       "value": 1783,
+       "value": 1784,
        "unit": "count"
       },
       {
@@ -654,7 +654,7 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 258.17,
+       "value": 258.25,
        "unit": "count"
       },
       {
@@ -666,18 +666,18 @@
       {
        "type": "reach",
        "name": "Reach",
-       "value": 1507,
+       "value": 1512,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.587Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.899Z"
     },
     {
      "id": "6b27cc75cdca2b4c2a844c7f",
-     "text": "هزینه‌ی فکر و خیال، از لحظه‌ی حالت پرداخت می‌شه.\nجسمت سر میزه، ولی ذهنت هنوز داره روزِ بدت رو دوره می‌کنه…\nتا وقتی برنگردی به همین‌جا، این چرخه از اول تکرار می‌شه.\n\nآخرین باری که وسط جمع بودی ولی ذهنت یه جای دیگه بود، کی بود؟ 🤍\n\nOverthinking doesn't just replay a bad day—it charges you your present moment.\nYour body is at the table, while your mind is still stuck in the loop.",
+     "text": "هزینهی فکر و خیال، از لحظهی حالت پرداخت میشه. جسمت سر میزه، ولی ذهنت هنوز داره روزِ بدت رو دوره میکنه… تا وقتی برنگردی به همینجا، این چرخه از اول تکرار میشه. آخرین باری که وسط جمع بودی ولی ذهنت یه جای دیگه بود، کی بود؟ 🤍 Overthinking doesn't just replay a bad day—it charges you your present moment. Your body is at the table, while your mind is still stuck in the loop.",
      "dueAt": "2026-12-20T14:36:00.000Z",
      "channelId": "6ae48c482f1f5ed6481f63ca",
-     "externalLink": "https://tiktok.com/@titan_station/video/7721394990282280213",
+     "externalLink": "https://www.tiktok.com/@titan_station/video/7721394990282280213?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
      "metrics": [
       {
        "type": "reactions",
@@ -728,7 +728,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T04:20:10.792Z"
+     "metricsUpdatedAt": "2026-12-24T16:08:03.242Z"
     },
     {
      "id": "6b27cc73425e7504c4a513da",
@@ -758,7 +758,7 @@
       {
        "type": "views",
        "name": "Views",
-       "value": 2448,
+       "value": 2452,
        "unit": "count"
       },
       {
@@ -776,7 +776,7 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 207.91,
+       "value": 208.31,
        "unit": "count"
       },
       {
@@ -792,7 +792,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.414Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.899Z"
     },
     {
      "id": "6b269def71b6616dbb024934",
@@ -850,7 +850,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T04:20:10.792Z"
+     "metricsUpdatedAt": "2026-12-24T16:08:03.276Z"
     },
     {
      "id": "6b269de471b6616dbb023b69",
@@ -862,13 +862,13 @@
       {
        "type": "reactions",
        "name": "Reactions",
-       "value": 2906,
+       "value": 2917,
        "unit": "count"
       },
       {
        "type": "comments",
        "name": "Comments",
-       "value": 42,
+       "value": 44,
        "unit": "count"
       },
       {
@@ -880,41 +880,41 @@
       {
        "type": "views",
        "name": "Views",
-       "value": 58377,
+       "value": 58584,
        "unit": "count"
       },
       {
        "type": "shares",
        "name": "Shares",
-       "value": 2407,
+       "value": 2416,
        "unit": "count"
       },
       {
        "type": "saves",
        "name": "Saves",
-       "value": 1003,
+       "value": 1005,
        "unit": "count"
       },
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 24227.4,
+       "value": 24301.89,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 30.58,
+       "value": 30.57,
        "unit": "count"
       },
       {
        "type": "reach",
        "name": "Reach",
-       "value": 46492,
+       "value": 46649,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.589Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.899Z"
     },
     {
      "id": "6b2399c8c363a28e9465ff92",
@@ -962,17 +962,17 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 143.37,
+       "value": 144.13,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 13.7,
+       "value": 13.75,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T04:20:10.792Z"
+     "metricsUpdatedAt": "2026-12-24T16:08:03.180Z"
     },
     {
      "id": "6b2399c6c363a28e9465ff83",
@@ -1002,7 +1002,7 @@
       {
        "type": "views",
        "name": "Views",
-       "value": 1572,
+       "value": 1574,
        "unit": "count"
       },
       {
@@ -1020,23 +1020,23 @@
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 369.46,
+       "value": 369.6,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 17.24,
+       "value": 17.22,
        "unit": "count"
       },
       {
        "type": "reach",
        "name": "Reach",
-       "value": 1316,
+       "value": 1318,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.584Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.899Z"
     },
     {
      "id": "6b212d656e0af5e59f3e6ef8",
@@ -1060,13 +1060,13 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 7.07,
+       "value": 7.05,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Video Views",
-       "value": 806,
+       "value": 808,
        "unit": "count"
       },
       {
@@ -1078,23 +1078,23 @@
       {
        "type": "reach",
        "name": "Reach",
-       "value": 790,
+       "value": 800,
        "unit": "count"
       },
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 487.57,
+       "value": 245.3,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 18.53,
+       "value": 9.09,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T04:20:10.792Z"
+     "metricsUpdatedAt": "2026-12-24T16:08:03.185Z"
     },
     {
      "id": "6b212d63189bd94cb9101b7b",
@@ -1106,7 +1106,7 @@
       {
        "type": "reactions",
        "name": "Reactions",
-       "value": 1163,
+       "value": 1173,
        "unit": "count"
       },
       {
@@ -1118,31 +1118,31 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 8.43,
+       "value": 8.46,
        "unit": "percentage"
       },
       {
        "type": "views",
        "name": "Views",
-       "value": 34797,
+       "value": 35068,
        "unit": "count"
       },
       {
        "type": "shares",
        "name": "Shares",
-       "value": 637,
+       "value": 642,
        "unit": "count"
       },
       {
        "type": "saves",
        "name": "Saves",
-       "value": 624,
+       "value": 628,
        "unit": "count"
       },
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 11803.57,
+       "value": 11898.68,
        "unit": "count"
       },
       {
@@ -1154,11 +1154,11 @@
       {
        "type": "reach",
        "name": "Reach",
-       "value": 28956,
+       "value": 29100,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.624Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.899Z"
     },
     {
      "id": "6b1e9d92bee0e9daaee2c211",
@@ -1200,23 +1200,23 @@
       {
        "type": "reach",
        "name": "Reach",
-       "value": 656,
+       "value": 659,
        "unit": "count"
       },
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 140.32,
+       "value": 140.42,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 7.73,
+       "value": 7.7,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T04:20:10.792Z"
+     "metricsUpdatedAt": "2026-12-24T16:08:03.229Z"
     },
     {
      "id": "6b1e9d872efac0defc1c9dad",
@@ -1280,7 +1280,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.626Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.899Z"
     },
     {
      "id": "6b1c47bca005c256b6096c36",
@@ -1338,7 +1338,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T04:20:10.792Z"
+     "metricsUpdatedAt": "2026-12-24T16:08:03.206Z"
     },
     {
      "id": "6b1c47b18f298016c658ee6f",
@@ -1362,7 +1362,7 @@
       {
        "type": "engagementRate",
        "name": "Eng. Rate",
-       "value": 4.58,
+       "value": 4.57,
        "unit": "percentage"
       },
       {
@@ -1398,11 +1398,11 @@
       {
        "type": "reach",
        "name": "Reach",
-       "value": 1661,
+       "value": 1664,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.601Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.899Z"
     },
     {
      "id": "6b190a3215c75033616bd253",
@@ -1460,7 +1460,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T04:20:10.792Z"
+     "metricsUpdatedAt": "2026-12-24T16:08:03.137Z"
     },
     {
      "id": "6b190a26329a6542f16cc859",
@@ -1524,7 +1524,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.412Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.899Z"
     },
     {
      "id": "6b17b1faa28b87b0a42666b3",
@@ -1554,7 +1554,7 @@
       {
        "type": "views",
        "name": "Video Views",
-       "value": 5147,
+       "value": 5151,
        "unit": "count"
       },
       {
@@ -1566,23 +1566,23 @@
       {
        "type": "reach",
        "name": "Reach",
-       "value": 5092,
+       "value": 5130,
        "unit": "count"
       },
       {
        "type": "totalTimeWatched",
        "name": "Watch Time (min)",
-       "value": 1584.83,
+       "value": 1591.8,
        "unit": "count"
       },
       {
        "type": "averageTimeWatched",
        "name": "Avg. Watch Time (sec)",
-       "value": 11.43,
+       "value": 11.37,
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T04:20:10.792Z"
+     "metricsUpdatedAt": "2026-12-24T16:08:03.182Z"
     },
     {
      "id": "6b17b1eea28b87b0a42660e2",
@@ -1646,7 +1646,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.425Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.899Z"
     },
     {
      "id": "6b1683586a04f8c950587a66",
@@ -1710,7 +1710,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.591Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.899Z"
     },
     {
      "id": "6b167e14b74814b52a1cecd6",
@@ -1768,7 +1768,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T04:20:10.792Z"
+     "metricsUpdatedAt": "2026-12-24T16:08:03.209Z"
     },
     {
      "id": "6b153911b4760ec00e6b7edd",
@@ -1826,7 +1826,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T04:20:10.792Z"
+     "metricsUpdatedAt": "2026-12-24T16:08:03.174Z"
     },
     {
      "id": "6b1539116f7991d6c5361007",
@@ -1890,7 +1890,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T09:01:04.429Z"
+     "metricsUpdatedAt": "2026-12-24T16:00:31.899Z"
     }
    ]
   },
@@ -2036,7 +2036,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T03:15:02.919Z"
+     "metricsUpdatedAt": "2026-12-24T18:57:51.214Z"
     },
     {
      "id": "6b1e665e74fb13340942f945",
@@ -2158,7 +2158,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T03:15:02.919Z"
+     "metricsUpdatedAt": "2026-12-24T18:57:51.210Z"
     },
     {
      "id": "6b191cf989595cc0de449970",
@@ -2280,7 +2280,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T03:15:02.919Z"
+     "metricsUpdatedAt": "2026-12-24T18:57:51.221Z"
     },
     {
      "id": "6b1819a0f4ed5f4a28309d84",
@@ -2402,7 +2402,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T03:15:02.919Z"
+     "metricsUpdatedAt": "2026-12-24T18:57:51.195Z"
     },
     {
      "id": "6b16fa78141e7279bf0dc443",
@@ -2460,7 +2460,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T03:15:02.919Z"
+     "metricsUpdatedAt": "2026-12-24T18:57:51.205Z"
     },
     {
      "id": "6afb46a4173f6694f0b91b29",
@@ -2524,7 +2524,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-23T18:53:51.231Z"
+     "metricsUpdatedAt": "2026-12-24T18:57:51.207Z"
     },
     {
      "id": "6afb46a4173f6694f0b91b27",
@@ -2588,7 +2588,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-23T18:53:51.230Z"
+     "metricsUpdatedAt": "2026-12-24T18:57:51.212Z"
     }
    ]
   },
@@ -2676,7 +2676,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-24T03:13:22.849Z"
+     "metricsUpdatedAt": "2026-12-24T18:55:10.943Z"
     },
     {
      "id": "6b0093f315d939f6f7514d3f",
@@ -2856,7 +2856,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-20T14:39:06.849Z"
+     "metricsUpdatedAt": "2026-12-24T17:33:04.120Z"
     },
     {
      "id": "6aff3b0f616aa34a92058407",
@@ -2978,7 +2978,7 @@
        "unit": "count"
       }
      ],
-     "metricsUpdatedAt": "2026-12-20T14:39:06.842Z"
+     "metricsUpdatedAt": "2026-12-24T17:33:04.122Z"
     },
     {
      "id": "6afb4623b4a7756f8d81f2ab",
